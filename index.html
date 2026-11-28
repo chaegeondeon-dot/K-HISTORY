@@ -308,16 +308,33 @@ document.getElementById("searchInput").addEventListener("keydown",function(e){
 
 <div class="detail-overlay" id="historyDetail"
      onclick="if(event.target===this)closeHistoryDetail()">
-  <div class="detail-box">
-    <div style="color:#b8954b;font-size:12px;font-weight:bold"
-         id="detailCategory"></div>
-    <h2 id="detailTitle"></h2>
-    <p id="detailDescription"></p>
-    <button class="detail-close" onclick="closeHistoryDetail()">
-      닫기
-    </button>
+  
+<div class="detail-box">
+  <div id="detailCategory" style="color:#b8954b;font-size:12px;font-weight:bold"></div>
+
+  <h2 id="detailTitle"></h2>
+
+  <div class="detail-portrait">👑</div>
+
+  <div class="detail-info">
+    <div><span>출생</span><strong id="detailBirth">1397년</strong></div>
+    <div><span>사망</span><strong id="detailDeath">1450년</strong></div>
+    <div><span>재위</span><strong id="detailPeriod">1418~1450년</strong></div>
   </div>
+
+  <h3>인물 소개</h3>
+  <p id="detailDescription"></p>
+
+  <h3>주요 업적</h3>
+  <ul id="detailAchievements"></ul>
+
+  <h3>역사적 의의</h3>
+  <p id="detailSignificance"></p>
+
+  <button class="detail-close" onclick="closeHistoryDetail()">닫기</button>
 </div>
+</div>
+
 
 <script>
 const historyDetails = {
